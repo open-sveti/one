@@ -24,7 +24,7 @@
 
 ---
 
-## One¹ unopinionated Plugin
+## ➀ne unopinionated Plugin
 
 <!--section:plugin-->
 
@@ -80,7 +80,7 @@ $config.addPlugin(onePlugin, {
 
 ---
 
-## One¹ opinionated Config
+## ➀ne opinionated Config
 
 <!--section:config-->
 
@@ -148,7 +148,7 @@ Live example: https://github.com/open-sveti/one-examples/tree/main/og-images
 
 ---
 
-## All-in-One¹ Starter
+## All-in-➀ne Starter
 
 https://starter.buildawesome.one/
 
