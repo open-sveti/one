@@ -9,6 +9,7 @@
     "build": "npm run cli -- build"
   },
   "dependencies": {
-    "@sveti/one-config": "^1.5.5"
+    "@sveti/one-config": "^1.5.5",
+    "js-yaml": "^5.5.1"
   }
 }
