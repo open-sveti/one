@@ -109,15 +109,15 @@ export default async function ($config, pluginOptions = {}) {
   /* Build */
   $config.addPassthroughCopy(
     {
-      // From current working directory
-      "_public/": "/",
-      "media/": "/media/",
-      // Additionally from input dirs like `../` or `./site-1`
-      [`${inputDir}/_public/`]: "/",
-      [`${inputDir}/media/`]: "/media/",
+      "_public/": "/", // from current working directory
+      [`${inputDir}/_public/`]: "/", // from input dir (which might be different!)
     },
-    { expand: true }, // This follows/resolves symbolic links
+    { expand: true }, // expand symbolic links
   );
+  $config.addPassthroughCopy("**/*", {
+    mode: "html-relative", // https://build.awesome.me/docs/copy/#copy-a-file-alongside-a-template
+    expand: true, // expand symbolic links
+  });
 
   /* Internal */
   // Jekyll templates compatibility
