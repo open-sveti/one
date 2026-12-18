@@ -107,17 +107,23 @@ export default async function ($config, pluginOptions = {}) {
   });
 
   /* Build */
+  const _copyOptions = { expand: true }; // expand symbolic links
   $config.addPassthroughCopy(
     {
       "_public/": "/", // from current working directory
       [`${inputDir}/_public/`]: "/", // from input dir (which might be different!)
     },
-    { expand: true }, // expand symbolic links
+    _copyOptions,
   );
-  $config.addPassthroughCopy("**/*", {
-    mode: "html-relative", // https://build.awesome.me/docs/copy/#copy-a-file-alongside-a-template
-    expand: true, // expand symbolic links
-  });
+  if (cwdDotDir) {
+    $config.addPassthroughCopy("**/*.png", _copyOptions); // fallback until https://github.com/11ty/buildawesome/issues/4486
+  } else {
+    $config.addPassthroughCopy(`${inputDir}**/*`, {
+      mode: "html-relative", // https://build.awesome.me/docs/copy/#copy-a-file-alongside-a-template
+      failOnError: false, // otherwise fails on #anchor links
+      copyOptions: _copyOptions,
+    });
+  }
 
   /* Internal */
   // Jekyll templates compatibility
