@@ -116,7 +116,7 @@ export default async function ($config, pluginOptions = {}) {
     _copyOptions,
   );
   if (cwdDotDir) {
-    $config.addPassthroughCopy("**/*.png", _copyOptions); // fallback until https://github.com/11ty/buildawesome/issues/4486
+    $config.addPassthroughCopy(`${inputDir}**/*.png`, _copyOptions); // fallback until https://github.com/11ty/buildawesome/issues/4486
   } else {
     $config.addPassthroughCopy(`${inputDir}**/*`, {
       mode: "html-relative", // https://build.awesome.me/docs/copy/#copy-a-file-alongside-a-template
