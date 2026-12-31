@@ -7,7 +7,7 @@
 
 <section align="center">
 
-<h1>Build Awesome <mark>➀ne</mark></h1>
+<h1>Build Awesome <mark>⓵ne</mark></h1>
 
 <big>All-in-One kit for Build Awesome (11ty).</big>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## ➀ne unopinionated Plugin
+## ⓵ne unopinionated Plugin
 
 <!--section:plugin-->
 
@@ -80,7 +80,7 @@ $config.addPlugin(onePlugin, {
 
 ---
 
-## ➀ne opinionated Config
+## ⓵ne opinionated Config
 
 <!--section:config-->
 
@@ -148,7 +148,7 @@ Live example: https://github.com/open-sveti/one-examples/tree/main/og-images
 
 ---
 
-## All-in-➀ne Starter
+## All-in-⓵ne Starter
 
 https://starter.buildawesome.one/
 
