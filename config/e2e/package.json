@@ -9,6 +9,7 @@
     "build": "npm run cli -- build"
   },
   "dependencies": {
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "@sveti/one-config": "^1.5.6",
     "js-yaml": "^5.6.1"
   }
